@@ -3,8 +3,8 @@
 ## What this is
 
 .NET 10 clean-architecture project (Core / Application / Infrastructure).
-CLI (Spectre.Console) and UI (Avalonia) projects are planned in the README
-but not yet implemented. Only three class-library projects exist.
+UI (Avalonia + ReactiveUI) project is implemented. CLI (Spectre.Console) is
+planned but not yet started.
 
 ## Build
 
@@ -16,8 +16,8 @@ No custom scripts, no codegen step.
 ## Architecture
 
 - `Core` — domain entities, enums, repository interfaces.
-- `Application` — service classes, FluentValidation validators, DTO records,
-  mapping extensions. References Core only.
+- `Application` (namespace `ApplicationCore`) — service classes, FluentValidation
+  validators, DTO records, mapping extensions. References Core only.
 - `Infrastructure` — EF Core + SQLite. Contains AppDbContext, repository
   implementations, and DI registration (`AddInfrastructure`).
 - `Application` — also has `AddApplication` DI extension that registers
@@ -31,4 +31,3 @@ Microsoft.Extensions.DependencyInjection 10.0.8.
 ## Current limitations
 
 - No test projects, no CI/CD.
-- Infrastructure has EF Core + SQLite but no migrations yet.
