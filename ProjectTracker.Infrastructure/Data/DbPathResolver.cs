@@ -1,3 +1,5 @@
+namespace ProjectTracker.Infrastructure.Data;
+
 public static class DbPathResolver
 {
     public static string GetDefaultPath()
