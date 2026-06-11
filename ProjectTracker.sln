@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProjectTracker.Core", "ProjectTracker.Core\ProjectTracker.Core.csproj", "{27621859-349D-4E24-ABDD-C357E8BF7C59}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProjectTracker.Application", "ProjectTracker.Application\ProjectTracker.Application.csproj", "{5440A54D-B897-4CD8-89A2-68D69A07D856}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProjectTracker.Infrastructure", "ProjectTracker.Infrastructure\ProjectTracker.Infrastructure.csproj", "{5666BA2E-C9F3-4BDE-B8EA-9C1F322CBCFF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{27621859-349D-4E24-ABDD-C357E8BF7C59}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27621859-349D-4E24-ABDD-C357E8BF7C59}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27621859-349D-4E24-ABDD-C357E8BF7C59}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27621859-349D-4E24-ABDD-C357E8BF7C59}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5440A54D-B897-4CD8-89A2-68D69A07D856}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5440A54D-B897-4CD8-89A2-68D69A07D856}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5440A54D-B897-4CD8-89A2-68D69A07D856}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5440A54D-B897-4CD8-89A2-68D69A07D856}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5666BA2E-C9F3-4BDE-B8EA-9C1F322CBCFF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5666BA2E-C9F3-4BDE-B8EA-9C1F322CBCFF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5666BA2E-C9F3-4BDE-B8EA-9C1F322CBCFF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5666BA2E-C9F3-4BDE-B8EA-9C1F322CBCFF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
