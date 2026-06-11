@@ -9,10 +9,13 @@ namespace ProjectTracker.Infrastructure;
 public static class DependencyInjection
 {
     public static IServiceCollection AddInfrastructure(
-        this IServiceCollection services, string connectionString)
+        this IServiceCollection services,
+        string connectionString
+    )
     {
         services.AddDbContext<AppDbContext>(options =>
-            options.UseSqlite(connectionString));
+            options.UseSqlite($"Data Source={DbPathResolver.GetDefaultPath()}")
+        );
 
         services.AddScoped<IProjectRepository, ProjectRepository>();
         services.AddScoped<ITaskRepository, TaskRepository>();
