@@ -1,13 +1,13 @@
 using FluentValidation;
-using ProjectTracker.Application.Common.Dtos;
-using ProjectTracker.Application.Common.Mappings;
-using ProjectTracker.Application.Projects.Requests;
-using ProjectTracker.Application.Projects.Validator;
+using ProjectTracker.ApplicationCore.Common.Dtos;
+using ProjectTracker.ApplicationCore.Common.Mappings;
+using ProjectTracker.ApplicationCore.Projects.Requests;
+using ProjectTracker.ApplicationCore.Projects.Validator;
 using ProjectTracker.Core.Entities;
 using ProjectTracker.Core.Enums;
 using ProjectTracker.Core.Interfaces;
 
-namespace ProjectTracker.Application.Projects;
+namespace ProjectTracker.ApplicationCore.Projects;
 
 public class ProjectService : IProjectService
 {

@@ -1,5 +1,5 @@
 using ProjectTracker.Core.Enums;
 
-namespace ProjectTracker.Application.Tasks.Requests;
+namespace ProjectTracker.ApplicationCore.Tasks.Requests;
 
 public record UpdateTaskStatusRequest(Guid ProjectId, Guid TaskId, TaskItemStatus Status);

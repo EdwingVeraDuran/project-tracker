@@ -1,8 +1,8 @@
 using FluentValidation;
 using ProjectTracker.Core.Interfaces;
-using ProjectTracker.Application.Tasks.Requests;
+using ProjectTracker.ApplicationCore.Tasks.Requests;
 
-namespace ProjectTracker.Application.Tasks.Validator;
+namespace ProjectTracker.ApplicationCore.Tasks.Validator;
 
 public class CreateTaskValidator : AbstractValidator<CreateTaskRequest>
 {

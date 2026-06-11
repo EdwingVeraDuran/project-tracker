@@ -1,9 +1,9 @@
 using FluentValidation;
-using ProjectTracker.Application.Projects.Requests;
+using ProjectTracker.ApplicationCore.Projects.Requests;
 using ProjectTracker.Core.Enums;
 using ProjectTracker.Core.Interfaces;
 
-namespace ProjectTracker.Application.Projects.Validator;
+namespace ProjectTracker.ApplicationCore.Projects.Validator;
 
 public class DeleteProjectValidator : AbstractValidator<DeleteProjectRequest>
 {

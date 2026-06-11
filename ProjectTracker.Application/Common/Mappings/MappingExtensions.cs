@@ -1,7 +1,7 @@
-using ProjectTracker.Application.Common.Dtos;
+using ProjectTracker.ApplicationCore.Common.Dtos;
 using ProjectTracker.Core.Entities;
 
-namespace ProjectTracker.Application.Common.Mappings;
+namespace ProjectTracker.ApplicationCore.Common.Mappings;
 
 public static class MappingExtensions
 {

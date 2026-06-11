@@ -1,9 +1,9 @@
 using FluentValidation;
 using Microsoft.Extensions.DependencyInjection;
-using ProjectTracker.Application.Projects;
-using ProjectTracker.Application.Tasks;
+using ProjectTracker.ApplicationCore.Projects;
+using ProjectTracker.ApplicationCore.Tasks;
 
-namespace ProjectTracker.Application;
+namespace ProjectTracker.ApplicationCore;
 
 public static class DependencyInjection
 {

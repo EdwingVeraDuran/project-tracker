@@ -1,13 +1,13 @@
 using FluentValidation;
-using ProjectTracker.Application.Common.Dtos;
-using ProjectTracker.Application.Common.Mappings;
-using ProjectTracker.Application.Tasks.Requests;
-using ProjectTracker.Application.Tasks.Validator;
+using ProjectTracker.ApplicationCore.Common.Dtos;
+using ProjectTracker.ApplicationCore.Common.Mappings;
+using ProjectTracker.ApplicationCore.Tasks.Requests;
+using ProjectTracker.ApplicationCore.Tasks.Validator;
 using ProjectTracker.Core.Entities;
 using ProjectTracker.Core.Enums;
 using ProjectTracker.Core.Interfaces;
 
-namespace ProjectTracker.Application.Tasks;
+namespace ProjectTracker.ApplicationCore.Tasks;
 
 public class TaskService : ITaskService
 {

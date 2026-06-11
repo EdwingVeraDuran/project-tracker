@@ -1,7 +1,7 @@
-using ProjectTracker.Application.Common.Dtos;
-using ProjectTracker.Application.Projects.Requests;
+using ProjectTracker.ApplicationCore.Common.Dtos;
+using ProjectTracker.ApplicationCore.Projects.Requests;
 
-namespace ProjectTracker.Application.Projects;
+namespace ProjectTracker.ApplicationCore.Projects;
 
 public interface IProjectService
 {

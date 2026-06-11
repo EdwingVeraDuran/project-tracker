@@ -1,7 +1,7 @@
-using ProjectTracker.Application.Common.Dtos;
-using ProjectTracker.Application.Tasks.Requests;
+using ProjectTracker.ApplicationCore.Common.Dtos;
+using ProjectTracker.ApplicationCore.Tasks.Requests;
 
-namespace ProjectTracker.Application.Tasks;
+namespace ProjectTracker.ApplicationCore.Tasks;
 
 public interface ITaskService
 {

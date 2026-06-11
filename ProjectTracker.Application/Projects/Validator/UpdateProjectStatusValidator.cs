@@ -1,8 +1,8 @@
 using FluentValidation;
-using ProjectTracker.Application.Projects.Requests;
+using ProjectTracker.ApplicationCore.Projects.Requests;
 using ProjectTracker.Core.Interfaces;
 
-namespace ProjectTracker.Application.Projects.Validator;
+namespace ProjectTracker.ApplicationCore.Projects.Validator;
 
 public class UpdateProjectStatusValidator : AbstractValidator<UpdateProjectStatusRequest>
 {
