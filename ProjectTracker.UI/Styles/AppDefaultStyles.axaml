@@ -1,0 +1,66 @@
+<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Design.PreviewWith>
+        <Border Padding="20">
+            <!-- Add Controls for Previewer Here -->
+            <StackPanel Spacing="12">
+                <TextBlock Text="Project Tracker" />
+                <TextBlock Classes="Muted" Text="Project Tracker" />
+                <TextBlock Classes="Title" Text="Project Tracker" />
+                <TextBlock Classes="Subtitle" Text="Project Tracker" />
+                <Button Classes="CreateButton">
+                    <StackPanel Orientation="Horizontal" Spacing="4">
+                        <TextBlock Text="Icono" />
+                        <TextBlock Text="Texto" />
+                    </StackPanel>
+                </Button>
+                <Button Grid.Row="0" Grid.RowSpan="2" Grid.Column="2" Classes="CreateButton">
+                    <StackPanel Orientation="Horizontal" Spacing="4">
+                        <Label Classes="Icon" Content="&#xe3d4;" />
+                        <TextBlock Text="Crear Proyecto" />
+                    </StackPanel>
+                </Button>
+            </StackPanel>
+        </Border>
+    </Design.PreviewWith>
+
+    <!-- Add Styles Here -->
+    <Style Selector="Window">
+        <Setter Property="FontFamily" Value="{DynamicResource InterRegular}" />
+    </Style>
+
+    <Style Selector="TextBlock">
+        <Setter Property="FontWeight" Value="Regular" />
+        <Setter Property="FontSize" Value="16" />
+    </Style>
+
+    <Style Selector="TextBlock.Title">
+        <Setter Property="FontWeight" Value="SemiBold" />
+        <Setter Property="FontSize" Value="24" />
+    </Style>
+
+    <Style Selector="TextBlock.Subtitle">
+        <Setter Property="FontWeight" Value="SemiBold" />
+        <Setter Property="FontSize" Value="18" />
+    </Style>
+
+    <Style Selector="TextBlock.Muted">
+        <Setter Property="Foreground" Value="{DynamicResource TextSecondary}" />
+    </Style>
+
+    <Style Selector="Label.Icon">
+        <Setter Property="FontFamily" Value="{DynamicResource Phosphor-Regular}" />
+        <Setter Property="FontSize" Value="16" />
+    </Style>
+
+    <Style Selector="Button.CreateButton">
+        <Setter Property="Background" Value="{DynamicResource PrimaryBrush}" />
+        <Setter Property="Foreground" Value="{DynamicResource TextWhite}" />
+    </Style>
+
+    <Style Selector="Button.CreateButton:pointerover /template/ ContentPresenter">
+        <Setter Property="Background" Value="{DynamicResource PrimaryBrush}" />
+        <Setter Property="Foreground" Value="{DynamicResource TextWhite}" />
+    </Style>
+
+</Styles>

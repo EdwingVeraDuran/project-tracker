@@ -1,0 +1,19 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- Add Resources Here -->
+    <SolidColorBrush x:Key="Background" Color="White" />
+    <SolidColorBrush x:Key="TextPrimary" Color="Black" />
+    <SolidColorBrush x:Key="TextSecondary" Color="Gray" />
+    <SolidColorBrush x:Key="TextWhite" Color="White" />
+    <SolidColorBrush x:Key="PrimaryBrush" Color="Black" />
+    <SolidColorBrush x:Key="SecondaryBrush" Color="Gray" />
+
+    <SolidColorBrush x:Key="NotStartedBrush" Color="DimGray" />
+    <SolidColorBrush x:Key="InProgressBrush" Color="RoyalBlue" />
+    <SolidColorBrush x:Key="CompletedBrush" Color="LawnGreen" />
+    <SolidColorBrush x:Key="OnHoldBrush" Color="Yellow" />
+
+    <FontFamily x:Key="InterRegular">/Assets/Fonts/Inter-Regular.ttf#Inter</FontFamily>
+    <FontFamily x:Key="Phosphor-Regular">/Assets/Fonts/Phosphor.ttf#Phosphor</FontFamily>
+    <FontFamily x:Key="Phosphor-Fill">/Assets/Fonts/Phosphor-Fill.ttf#Phosphor</FontFamily>
+</ResourceDictionary>

@@ -6,6 +6,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProjectTracker.Application"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProjectTracker.Infrastructure", "ProjectTracker.Infrastructure\ProjectTracker.Infrastructure.csproj", "{5666BA2E-C9F3-4BDE-B8EA-9C1F322CBCFF}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProjectTracker.UI", "ProjectTracker.UI\ProjectTracker.UI.csproj", "{74B626CF-C279-4A4E-A688-61735D555F31}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -24,5 +26,9 @@ Global
 		{5666BA2E-C9F3-4BDE-B8EA-9C1F322CBCFF}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{5666BA2E-C9F3-4BDE-B8EA-9C1F322CBCFF}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{5666BA2E-C9F3-4BDE-B8EA-9C1F322CBCFF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{74B626CF-C279-4A4E-A688-61735D555F31}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{74B626CF-C279-4A4E-A688-61735D555F31}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{74B626CF-C279-4A4E-A688-61735D555F31}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{74B626CF-C279-4A4E-A688-61735D555F31}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
